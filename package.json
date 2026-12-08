@@ -1,0 +1,25 @@
+{
+  "name": "mochi-tree-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "build:single": "node --input-type=commonjs -e \"process.env.SINGLE_FILE='1'; require('child_process').execSync('npx vite build', { stdio: 'inherit' })\"",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "lz-string": "^1.5.0",
+    "postprocessing": "^6.39.6",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/lz-string": "^1.5.0",
+    "@types/three": "0.187.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
