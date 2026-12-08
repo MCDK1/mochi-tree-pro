@@ -18,8 +18,7 @@ export default defineConfig({
       : {
           output: {
             manualChunks: {
-              three: ['three'],
-              postfx: ['postprocessing']
+              three: ['three']
             }
           }
         }
